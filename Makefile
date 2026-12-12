@@ -1,7 +1,7 @@
 OUTPUT_DIR ?= ./output
 DOCKERFILE ?= ./Dockerfile
-OPENCODE_REF ?= dev
-OPENCODE_VERSION ?= latest
+OPENCODE_REF ?= v2.5.1
+OPENCODE_VERSION ?= 2.5.1
 
 .PHONY: all build extract clean
 
